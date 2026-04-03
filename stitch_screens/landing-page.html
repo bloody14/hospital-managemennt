@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clinical Ethereal | Healthcare Simplified</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e1e2ec",
+                    "on-primary-fixed": "#001848",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#bdc7d6",
+                    "on-primary-container": "#c4d2ff",
+                    "primary-container": "#0052cc",
+                    "surface-container": "#ededf8",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "secondary-fixed": "#d9e3f2",
+                    "outline": "#737685",
+                    "on-surface-variant": "#434654",
+                    "on-primary": "#ffffff",
+                    "surface": "#faf8ff",
+                    "on-secondary-fixed": "#131c27",
+                    "inverse-surface": "#2e3038",
+                    "background": "#faf8ff",
+                    "surface-dim": "#d9d9e4",
+                    "tertiary-fixed-dim": "#ffb59b",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#5b6572",
+                    "on-background": "#191b23",
+                    "inverse-on-surface": "#f0f0fb",
+                    "on-surface": "#191b23",
+                    "tertiary": "#7b2600",
+                    "primary-fixed": "#dae2ff",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#0c56d0",
+                    "on-tertiary-container": "#ffc6b2",
+                    "secondary-container": "#d9e3f2",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdbcf",
+                    "surface-bright": "#faf8ff",
+                    "outline-variant": "#c3c6d6",
+                    "on-secondary-fixed-variant": "#3e4853",
+                    "surface-container-high": "#e7e7f2",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#a33500",
+                    "secondary": "#555f6c",
+                    "on-tertiary-fixed-variant": "#812800",
+                    "inverse-primary": "#b2c5ff",
+                    "primary": "#003d9b",
+                    "surface-container-highest": "#e1e2ec",
+                    "on-primary-fixed-variant": "#0040a2",
+                    "surface-container-low": "#f3f3fd",
+                    "on-tertiary-fixed": "#380d00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-primary">
+<!-- TopAppBar -->
+<header class="bg-white/70 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_8px_40px_rgba(12,86,208,0.06)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-xl font-extrabold tracking-tighter text-blue-800">Clinical Ethereal</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-blue-700 font-semibold border-b-2 border-blue-600 transition-colors py-1" href="#">Home</a>
+<a class="text-slate-500 font-medium hover:bg-slate-100/50 transition-colors px-3 py-1 rounded-lg" href="#">Doctors</a>
+<a class="text-slate-500 font-medium hover:bg-slate-100/50 transition-colors px-3 py-1 rounded-lg" href="#">Services</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden md:block text-slate-500 font-medium hover:text-blue-600 transition-colors" href="#">Login</a>
+<a class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-semibold shadow-[0_8px_40px_rgba(12,86,208,0.06)] active:scale-95 duration-150 transition-all" href="#">Signup</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-24 md:pt-32 md:pb-48">
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-6 space-y-8">
+<div class="inline-flex items-center gap-2 bg-primary-fixed px-4 py-1.5 rounded-full text-on-primary-fixed-variant text-sm font-semibold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                        Trusted by 10k+ Healthcare Professionals
+                    </div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-on-background leading-[1.1]">
+                        Healthcare <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Simplified</span>
+</h1>
+<p class="text-on-surface-variant text-xl md:text-2xl leading-relaxed max-w-xl">
+                        Professional care at your fingertips. Experience a seamless connection between patient needs and clinical excellence.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-5 rounded-xl font-bold text-lg shadow-[0_20px_50px_rgba(12,86,208,0.15)] hover:scale-[1.02] transition-transform active:scale-95">
+                            Book Appointment
+                        </button>
+<button class="bg-surface-container-high text-on-secondary-container px-10 py-5 rounded-xl font-bold text-lg hover:bg-surface-container-highest transition-colors active:scale-95">
+                            View Doctors
+                        </button>
+</div>
+</div>
+<div class="md:col-span-6 relative">
+<div class="absolute -top-12 -right-12 w-72 h-72 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-12 -left-12 w-96 h-96 bg-tertiary/5 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden shadow-[0_40px_80px_rgba(12,86,208,0.1)] border-8 border-white">
+<img alt="Professional healthcare consultant" class="w-full h-auto aspect-[4/3] object-cover" data-alt="Modern high-tech clinical consultation room with a smiling professional female doctor holding a digital tablet in soft bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3Ttqg0F-ZcryizkR1FvbTmnVvo3sMxXL1_FB9Tpcj05JGeWatQt4GRjfRsUE1_VwIIw_nPDZK4eOtclNQdujhKLYG4p1EWFi_QmQPV67i7R0bXhnuVTtBaRuy7aFgbQzcUAQIcp_GQyRjEmBF0_T_2wnT6a_JPPqpmF2lTwagRPglmGpDCSjByT5kwVIL932i9opytx-g2QwXnI-bVNj6FUo6U73XdBKZ19lOBi4dWOqSc6izq2b7NoiZDWPPkCZ-AMEold-vMZbl"/>
+<div class="absolute bottom-6 left-6 right-6 bg-white/70 backdrop-blur-xl p-6 rounded-2xl flex items-center gap-4">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white">monitoring</span>
+</div>
+<div>
+<p class="text-on-surface font-bold">Live Monitoring</p>
+<p class="text-on-surface-variant text-sm">Real-time vitals tracking enabled</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-on-background">Advanced Clinical Tools</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg">Harnessing the power of precision medicine and intuitive design to better serve your health journey.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- AI Diagnosis -->
+<div class="group bg-surface-container-lowest p-10 rounded-xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 transition-colors group-hover:bg-primary group-hover:text-white text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4">AI Diagnosis</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Smart diagnostics powered by advanced algorithms to assist in early detection and personalized health insights.
+                        </p>
+</div>
+<!-- Easy Booking -->
+<div class="group bg-surface-container-lowest p-10 rounded-xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 transition-colors group-hover:bg-primary group-hover:text-white text-primary">
+<span class="material-symbols-outlined text-3xl">calendar_month</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4">Easy Booking</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Intuitive scheduling that respects your time. Book, reschedule, or cancel appointments with a single tap.
+                        </p>
+</div>
+<!-- Secure Records -->
+<div class="group bg-surface-container-lowest p-10 rounded-xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 transition-colors group-hover:bg-primary group-hover:text-white text-primary">
+<span class="material-symbols-outlined text-3xl">shield_lock</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4">Secure Records</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            HIPAA-compliant data encryption ensures your medical history remains private and accessible only to you.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="space-y-4">
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-on-background">Patient Experiences</h2>
+<p class="text-on-surface-variant text-lg">Read how Clinical Ethereal is changing lives one consultation at a time.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-3 rounded-full border border-outline-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-3 rounded-full border border-outline-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-10 rounded-xl border border-white/50">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl text-on-surface mb-8 italic">"The interface is so calming. Booking my cardiologist was faster than sending a text. Truly a digital sanctuary for healthcare."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Patient profile" class="w-full h-full object-cover" data-alt="Portrait of a smiling young woman with clear skin and natural lighting in a bright airy studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAMV05vHCWR3nkpyWCDsJRLGYdk0YSXzk9bs1hX4IcJLqtHYJdqPwuoW-tQC51Jjcb6xDXk7vwmXhmHaOHFgP1AbWY71Xg-lO6lVTjwRAAHMKS7RnHDrrnyS85f82C8SwYotF5TjB78KgrKTckxzSg5_rsYYqJuZn671Mk53-7747iXVsZXoBYqm-NciwST9xuLsV_c-931qMn1ymO68wjMO5G9QPgo8NguIkgV6ndZb6sTfgyvjHnz28Ul9FDTRCRWxp1q39R-xg1"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Sarah Jenkins</p>
+<p class="text-sm text-on-surface-variant">Marketing Executive</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-10 rounded-xl border border-white/50">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl text-on-surface mb-8 italic">"Finally, a system that understands both the doctor's need for precision and the patient's need for simple communication."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Patient profile" class="w-full h-full object-cover" data-alt="Portrait of a middle-aged professional man with a kind expression and warm outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEQhs_cQqV6QTPcV5wvyW-H-3P79nlEE6IGwHUAuNat2EFe1rGD5pTN1_FNWFoO3lOF3_WCNrtxzYH4f-TNtSp_u61SUd5vxkh305UdyD_HiGfl0kNWXQ-XVoGpZnDNcEwmsthCuYh7x3TVv9XLUkN8wybeQIo3FzDq5a-4zduZU4b3rSEupdVjplDa5jjfJ1bQwwRJmLF00yRE4qmU9z3FF-E9YonoP6Y6b_QFM8WJzX0eTgKArhedpwV-EWrLFR8H3cCAAeo7mnL"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">David Chen</p>
+<p class="text-sm text-on-surface-variant">Software Architect</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-primary rounded-xl p-12 md:p-24 text-center text-on-primary relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-50"></div>
+<div class="relative z-10 space-y-8">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">Ready to prioritize your health?</h2>
+<p class="text-primary-fixed max-w-xl mx-auto text-lg md:text-xl">Join thousands of patients who have already switched to a more intelligent way of managing their healthcare.</p>
+<button class="bg-white text-primary px-12 py-5 rounded-full font-bold text-lg shadow-xl hover:bg-primary-fixed transition-colors active:scale-95">
+                            Get Started Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 w-full py-12 mt-auto border-t border-slate-200/50">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-lg font-bold text-slate-900">Clinical Ethereal</span>
+<p class="font-inter text-xs tracking-wide text-slate-400">© 2024 Clinical Ethereal. Secure Healthcare Systems.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-inter text-xs tracking-wide text-slate-400 hover:text-blue-500 transition-colors" href="#">Privacy Policy</a>
+<a class="font-inter text-xs tracking-wide text-slate-400 hover:text-blue-500 transition-colors" href="#">Terms of Service</a>
+<a class="font-inter text-xs tracking-wide text-slate-400 hover:text-blue-500 transition-colors" href="#">HIPAA Compliance</a>
+<a class="font-inter text-xs tracking-wide text-slate-400 hover:text-blue-500 transition-colors" href="#">Contact Support</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-slate-400 hover:text-primary transition-colors shadow-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-slate-400 hover:text-primary transition-colors shadow-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
